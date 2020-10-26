@@ -1,0 +1,1 @@
+Definicja pól w bazie danych# 
