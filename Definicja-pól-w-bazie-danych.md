@@ -1,1 +1,1 @@
-Definicja pól w bazie danych# 
+# Definicja pól w bazie danych
