@@ -2,7 +2,7 @@
 
 ## Diagram komponentów
 
-![](https://github.com/KamilKwapisz/POP-system-obliczen-wysokoskalowych/blob/main/diagrams/DiagramKomponentow.png)
+![](https://github.com/KamilKwapisz/POP-system-obliczen-wysokoskalowych/blob/main/diagrams/diagram_komponentow_2.png)
 
 ## Diagramy sekwencji
 
