@@ -78,7 +78,7 @@ Scenariusz główny:
 1. Klient klika przycisk "EDIT".
 2. System wyświetla formularz z danymi aplikacji.
 3. Klient wpisuje dane i wysyła formularz ze zmienioną nazwą aplikacji. 
-4. System wyświetla okno szczegółów aplikacji z informacją o zmianie nazwy aplikacji.
+4. System wyświetla okno szczegółów aplikacji.
 
 Scenariusz alternatywny(istnieje aplikacja o takiej nazwie):  
 {1.-3. scenariusz główny}  
@@ -93,7 +93,7 @@ Scenariusz główny:
 4. System pobiera ID aplikacji oraz jej nową nazwę.
 5. System sprawdza czy dana nazwa istnieje w bazie danych.
 6. System aktualizuje pole nazwy aplikacji w bazie danych.
-7. System wyświetla okno szczegółów aplikacji z informacją o zmianie nazwy aplikacji.
+7. System wyświetla okno szczegółów aplikacji.
 
 Scenariusz alternatywny (istnieje aplikacja o takiej nazwie):   
 {1. - 3. scenariusz główny}  
@@ -162,11 +162,6 @@ Scenariusz główny:
 2. Klient wpisuje ocenę liczbową.
 2. Klient klika przycisk “CONFIRM”.
 3. System wyświetla okno szczegółów aplikacji ze zaktualizowanym widokiem oceny klienta. 
-
-Scenariusz alteratywny(klient anulował dodawanie oceny):    
-{1. - 2. scenariusz główny}      
-3a. Klient klika przycisk "CANCEL".  
-4. System czyści pole komentarza.
 
 ### Testy z poziomu systemu
 PRE: Klient jest na stronie szczegółów aplikacji.  
