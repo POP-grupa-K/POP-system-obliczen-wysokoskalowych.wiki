@@ -145,7 +145,7 @@ PRE: Klient jest na stronie szczegółów aplikacji
 Scenariusz główny:
 1. Klient klika przycisk “EDIT”.
 2. System wyświetla formularz z danymi aplikacji.
-3. Klient wybiera opcję “CHANGE PHOTO”
+3. Klient wybiera opcję “Przeglądaj...”
 4. System wyświetla okno wyboru plików.
 5. Klient wczytuje plik z dysku lokalnego.
 6. System przetwarza przesłany plik. 
