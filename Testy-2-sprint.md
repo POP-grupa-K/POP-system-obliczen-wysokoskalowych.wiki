@@ -139,16 +139,16 @@ Scenariusz główny:
 3. Klient klika przycisk “EDIT”.
 4. System wyświetla formularz edycji zadania.  
 5. Klient wysyła wypełniony formularz.
-6. System aktualizuje widok kokpitu obliczeń z nowymi danymi zadania.   
+6. System aktualizuje widok kokpitu obliczeń z nowymi danymi zadania.     
 
-Scenariusz alternatywny (Klient anuluje edycje zadania):  
-{1. - 4. - scenariusz główny}  
-5. Klient analuje wypełnianie formularza.
-6. System wyświetla widok kokpitu obliczeń. 
+Scenariusz alternatywny (Klient anuluje edycje zadania):    
+{1. - 4. - scenariusz główny}    
+5. Klient analuje wypełnianie formularza.  
+6. System wyświetla widok kokpitu obliczeń.   
 
-Scenariusz altermatywny (Zadanie jest uruchomione): 
-{1. - 2. - scenariusz główny}
-3. System wyświetla przycisk "EDIT", który jest nieaktywny. 
+Scenariusz altermatywny (Zadanie jest uruchomione):   
+{1. - 2. - scenariusz główny}  
+3. System wyświetla przycisk "EDIT", który jest nieaktywny.   
 
 ### Testy z poziomu systemu
 PRE: Klient jest zalogowany.   
