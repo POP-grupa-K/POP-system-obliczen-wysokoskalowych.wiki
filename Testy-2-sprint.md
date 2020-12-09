@@ -101,7 +101,10 @@ PRE: Klient jest na stronie kokpitu obliczeń.
 
 Scenariusz główny:
 1. Klient klika przycisk "DELETE" w wierszu zadania, które chce usunąć.  
-2. System wyświetla klientowi informację o usunięciu zadania.
+2. System wyświetla klientowi informację o usunięciu zadania.  
+
+Scenariusz alternatywny (zadanie jest już uruchomione):  
+1. System wyświetla przycisk "DELETE", który jest nieaktywny.  
 
 ### Testy z poziomu systemu  
 PRE: Klient jest na stronie kokpitu obliczeń.  
