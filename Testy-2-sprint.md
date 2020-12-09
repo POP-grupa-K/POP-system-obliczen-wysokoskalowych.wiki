@@ -178,7 +178,7 @@ Scenariusz główny:
 6. System wyświetla komunikat "Added task to [nazwa_aplikacji]".
 
 Scenariusz alternatywny (klient anuluje dodanie zadania):     
-{1. - 3. scenariusz główny}    
+{1. - 4. scenariusz główny}    
 5. Klient klika przycisk "CANCEL".  
 6. System wyświetla stronę appstore.
 
@@ -207,11 +207,11 @@ Scenariusz główny:
 5. Klient wpisuje nazwę zadania w polu “Task name".  
 6. Klient wypełnia liczbę kredytów.  
 7. Klient naciska przycisk “ADD”.  
-8. System wyświetla komunikat “Added task to [nazwa_aplikacji]".  
+8. System wyświetla komunikat “Added task to [nazwa_aplikacji]".    
 
-Scenariusz alternatywny(klient anuluje dodanie zadania):  
-7. Klient naciska przycisk "CANCEL". 
-8. System wyświetla szczegóły aplikacji.  
+Scenariusz alternatywny(klient anuluje dodanie zadania):    
+7. Klient naciska przycisk "CANCEL".   
+8. System wyświetla szczegóły aplikacji.    
 
 ### Testy z poziomu systemu
 PRE: Klient jest na stronie szczegółów aplikacji.  
