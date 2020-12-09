@@ -65,7 +65,7 @@ Scenariusz główny:
 1. Klient klika przycisk “START” w wierszu zadania, które chce uruchomić.  
 2. System pobiera ID zadania.
 3. System przekazuje polecenie uruchomienia do TaskManagera.
-4. System uruchamia zadania zadanie.  
+4. System uruchamia zadanie.  
 5. System zmienia stan zadania w bazie danych.  
 6. System wyświetla klientowi informację o uruchomieniu zadania.  
 7. System pobiera dane o zużyciu kredytów z TaskManagera. 
