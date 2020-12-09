@@ -136,7 +136,7 @@ PRE: Klient jest na stronie kokpitu obliczeń.
 Scenariusz główny:
 1. Klient klika w nazwę zadania którego szczegóły chce wyświetlić.
 2. System wyświetla okno ze szczegółami zadania.
-3. Klient klika przycisk “EDYTUJ”.
+3. Klient klika przycisk “EDIT”.
 4. System wyświetla formularz edycji zadania.  
 5. Klient wysyła wypełniony formularz.
 6. System aktualizuje widok kokpitu obliczeń z nowymi danymi zadania.   
@@ -148,7 +148,7 @@ Scenariusz alternatywny (Klient anuluje edycje zadania):
 
 Scenariusz altermatywny (Zadanie jest uruchomione): 
 {1. - 2. - scenariusz główny}
-3. System wyświetla przycisk "EDYTUJ", który jest nieaktywny. 
+3. System wyświetla przycisk "EDIT", który jest nieaktywny. 
 
 ### Testy z poziomu systemu
 PRE: Klient jest zalogowany.   
@@ -157,7 +157,7 @@ Scenariusz główny:
 2. System pobiera ID zadania.
 3. System pobiera z bazy danych dane zadania.  
 4. System wyświetla okno ze szczegółami zadania.
-5. Klient klika przycisk "EDYTUJ". 
+5. Klient klika przycisk "EDIT". 
 6. System wyświetla formularz edycji zadania z wypełnionymi danymi aplikacji.  
 7. Klient wysyła wypełniony formularz.
 8. System przetwarza formularz.
