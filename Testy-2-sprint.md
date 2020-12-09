@@ -84,7 +84,7 @@ Scenariusz alternatywny(zadanie jest już uruchomione):
 1. System wyświetla przycisk "TERMINATE", który jest nieaktywny.
 
 ### Testy z poziomu systemu
-PRE: Klient jest na stronie kokpitu obliczeń.
+PRE: Klient jest na stronie kokpitu obliczeń.  
 Scenariusz główny:
 1. Klient klika przycisk “TERMINATE” w wierszu zadania, które chce zatrzymać.
 2. System pobiera ID zadania.
