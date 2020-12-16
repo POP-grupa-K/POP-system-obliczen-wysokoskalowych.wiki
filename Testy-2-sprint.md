@@ -39,7 +39,7 @@ PRE: Klient jest na stronie kokpit obliczeń.
 
 Scenariusz główny:
 1. Klient klika w nazwę aplikacji, której szczegóły zadania chce wyświetlić.
-2. System wyświetla Wszystkie zadania do tej aplikacji.
+2. System wyświetla wszystkie zadania do tej aplikacji.
 3. Klient klika w wybrane zadanie z danej aplikacji.
 4. System wyświetla szczegóły zadania.  
 
@@ -88,7 +88,7 @@ Scenariusz główny:
 2. System kończy zadanie.  
 3. System wyświetla informację o zakończeniu zadania.
 
-Scenariusz alternatywny(zadanie jest już uruchomione):   
+Scenariusz alternatywny(zadanie nie jest uruchomione):   
 1. System wyświetla przycisk "TERMINATE", który jest nieaktywny.
 
 ### Testy z poziomu systemu
