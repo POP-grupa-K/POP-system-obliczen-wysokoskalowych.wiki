@@ -184,10 +184,10 @@ Scenariusz główny:
 6. Klient naciska przycisk “ADD”. 
 7. System wyświetla komunikat o dodaniu nowego zadania.  
 
-Scenariusz alternatywny(klient anuluje dodanie nowego zadania):  
-{1. - 5.} Scenariusz główny
-6. Klient naciska przycisk "CANCEL". 
-7. System wyświetla okno kokpitu bez nowego zadania.  
+Scenariusz alternatywny(klient anuluje dodanie nowego zadania):    
+{1. - 5. - Scenariusz główny}  
+6. Klient naciska przycisk "CANCEL".   
+7. System wyświetla okno kokpitu bez nowego zadania.    
 
 ### Testy z poziomu systemu  
 1. Klient klika w zielony przycisk z plusem. 
