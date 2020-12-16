@@ -9,6 +9,7 @@ Scenariusze testowe:
 * Sprawdzenie statusu zadania
 * Dodanie zadania do kokpitu (z poziomu appstore)
 * Dodanie zadania do kokpitu (z poziomu szczegółów aplikacji)
+* Dodanie nowego zadania dla wybranej aplikacji
 
 
 ## 1. Wyświetlenie listy zadań  
