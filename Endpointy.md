@@ -8,4 +8,4 @@
 ![](https://github.com/KamilKwapisz/POP-system-obliczen-wysokoskalowych/blob/main/diagrams/endpointy_cockpit_3.png)
 
 ## App Builder
-![](https://github.com/KamilKwapisz/POP-system-obliczen-wysokoskalowych/blob/main/diagrams/endpointy_builder_1.PNG)
+![](https://github.com/KamilKwapisz/POP-system-obliczen-wysokoskalowych/blob/main/diagrams/endpointy_builder_2.PNG)
